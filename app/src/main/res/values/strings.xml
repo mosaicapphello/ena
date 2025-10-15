@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mosaic AI</string>
+    
+    <!-- Navigation -->
+    <string name="nav_templates">Explore</string>
+    <string name="nav_ai_video">Create</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_marketplace">Trade</string>
+    <string name="nav_video_details">Video Details</string>
+    <string name="nav_template_section">Template Section</string>
+</resources>
